@@ -44,6 +44,13 @@ This repository contains the 2026-12-20 snapshot of a five-dimensional battle-po
 | R | 42 ≤ P < 53 |
 | N | P < 42 |
 
+### 分档数量统计
+
+| 范围 | UR | SSR | SR | R | N | 合计 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 全站 21,170 题 | 81 | 1,437 | 5,031 | 11,639 | 2,982 | 21,170 |
+| 哥德巴赫研究台 11,008 题 | 40 | 693 | 2,664 | 6,349 | 1,262 | 11,008 |
+
 这些边界是针对本次冻结数据和固定公式校准的标签边界。它们是研究分流工具，不是数学定理，也不代表题目已经被证明。
 
 ### 数据来源和对账
@@ -62,6 +69,24 @@ This repository contains the 2026-12-20 snapshot of a five-dimensional battle-po
 3. 需要先看研究优先级时打开 `goldbach_open_review_queue.csv`。
 4. 需要理解评分口径时先阅读 `goldbach_battle_rubric.md`，再阅读 `goldbach_battle_report.md`。
 5. `source_url` 字段保留了题目或数据来源链接，`fetched_utc` 记录了采集时间，`rule_version` 记录了评分规则版本。
+
+CSV 筛选示例，筛选哥德巴赫研究台中处于 open 状态且评级为 UR 或 SSR 的题目，并按综合分数降序输出。
+
+```python
+import csv
+
+with open('goldbach_battle_ratings_all.csv', encoding='utf-8-sig', newline='') as f:
+    rows = csv.DictReader(f)
+    selected = [
+        row for row in rows
+        if row['desk'] == 'goldbach'
+        and row['status'] == 'open'
+        and row['rarity'] in {'UR', 'SSR'}
+    ]
+
+for row in sorted(selected, key=lambda r: float(r['power']), reverse=True)[:20]:
+    print(row['task_id'], row['rarity'], row['power'], row['plain_zh'])
+```
 
 ### 严谨度和限制
 
@@ -110,6 +135,13 @@ The snapshot uses these rarity bands.
 | R | 42 ≤ P < 53 |
 | N | P < 42 |
 
+### Tier counts
+
+| Scope | UR | SSR | SR | R | N | Total |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| All 21,170 tasks | 81 | 1,437 | 5,031 | 11,639 | 2,982 | 21,170 |
+| Goldbach 11,008 tasks | 40 | 693 | 2,664 | 6,349 | 1,262 | 11,008 |
+
 The boundaries are calibrated labels for this frozen snapshot and formula. They are triage labels, not mathematical facts, and they do not mean that a task has been proved.
 
 ### Data sources and reconciliation
@@ -128,6 +160,24 @@ The boundaries are calibrated labels for this frozen snapshot and formula. They 
 3. Start with `goldbach_open_review_queue.csv` for research prioritization.
 4. Read `goldbach_battle_rubric.md` for the scoring definition and `goldbach_battle_report.md` for the full audit context.
 5. The `source_url` field preserves a task or source link, `fetched_utc` records collection time, and `rule_version` records the scoring-rule version.
+
+CSV filtering example. This selects open Goldbach tasks rated UR or SSR and prints the top 20 by aggregate power.
+
+```python
+import csv
+
+with open('goldbach_battle_ratings_all.csv', encoding='utf-8-sig', newline='') as f:
+    rows = csv.DictReader(f)
+    selected = [
+        row for row in rows
+        if row['desk'] == 'goldbach'
+        and row['status'] == 'open'
+        and row['rarity'] in {'UR', 'SSR'}
+    ]
+
+for row in sorted(selected, key=lambda r: float(r['power']), reverse=True)[:20]:
+    print(row['task_id'], row['rarity'], row['power'], row['plain_zh'])
+```
 
 ### Rigor and limitations
 
