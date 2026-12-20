@@ -1,0 +1,280 @@
+﻿desk,program,tasks,proved,open,closed,refuted,mean_power,median_power,UR,SSR,SR,R,N
+abelian-cayley-hamilton,combinatorics,8,5,3,0,0,48,53.0,0,0,5,0,3
+antimagic-graphs,combinatorics,8,5,3,0,0,48,53.0,0,0,5,0,3
+arxiv-problems,(empty),7,7,0,0,0,59.57,60,0,3,4,0,0
+arxiv-problems,FormalConjectures,136,26,97,0,13,40.05,36.0,0,0,1,38,97
+ben-green,FormalConjectures,94,25,53,0,16,45.78,42.0,0,0,19,34,41
+ben-green,GowersPrimeDependence,33,32,1,0,0,56.3,58,0,0,29,4,0
+book-problems,FormalConjectures,113,10,84,0,19,38.8,36,0,0,0,29,84
+brownian-buried-points,BrownianBuriedPoints,33,28,5,0,0,49.42,51,0,0,7,21,5
+caccetta-haggkvist,combinatorics,121,114,7,0,0,49.95,51,0,0,6,108,7
+chromatic-trees,combinatorics,7,5,2,0,0,49.43,54,0,0,5,0,2
+eh-moment-frontier,fixed-even-moments,5,3,2,0,0,48.4,49,0,0,1,4,0
+eh-moment-frontier,fourth-moment,25,23,2,0,0,50.48,50,0,0,6,18,1
+eh-moment-frontier,second-moment,8,5,2,0,1,50.25,49.5,0,1,1,6,0
+eh-moment-frontier,vaughan-type-ii,12,11,1,0,0,49.67,48.5,0,0,2,10,0
+ember-edison-number-theory,(empty),1430,1430,0,0,0,52.13,50.0,0,214,176,1040,0
+ember-edison-number-theory,8xp4jtb47i5h,1,1,0,0,0,53,53,0,0,1,0,0
+ember-edison-number-theory,AdditiveNumberTheory,1,1,0,0,0,52,52,0,0,0,1,0
+ember-edison-number-theory,AnalyticNumberTheory,2,2,0,0,0,59.5,59.5,0,0,2,0,0
+ember-edison-number-theory,AnalyticTools,1,1,0,0,0,56,56,0,0,1,0,0
+ember-edison-number-theory,AxiomMath,10,10,0,0,0,55.6,56.0,0,0,9,1,0
+ember-edison-number-theory,AxiomMath and OpenAI,3,3,0,0,0,55,55,0,0,3,0,0
+ember-edison-number-theory,BinaryCircleMethod,1,1,0,0,0,59,59,0,0,1,0,0
+ember-edison-number-theory,BinaryGoldbach,1,1,0,0,0,54,54,0,0,1,0,0
+ember-edison-number-theory,BinaryGoldbachAdapter,1,1,0,0,0,52,52,0,0,0,1,0
+ember-edison-number-theory,BuchstabK2,1,1,0,0,0,48,48,0,0,0,1,0
+ember-edison-number-theory,BuchstabSwitching,1,1,0,0,0,61,61,0,1,0,0,0
+ember-edison-number-theory,CGandGameEngineLearner,1021,1021,0,0,0,53.37,54,0,0,626,395,0
+ember-edison-number-theory,ClassFieldTheory,1,1,0,0,0,50,50,0,0,0,1,0
+ember-edison-number-theory,DaniilKi,1,1,0,0,0,52,52,0,0,0,1,0
+ember-edison-number-theory,DirichletLFunctions,1,1,0,0,0,56,56,0,0,1,0,0
+ember-edison-number-theory,DirichletSeries,1,1,0,0,0,60,60,0,0,1,0,0
+ember-edison-number-theory,DivisorProblems,2,2,0,0,0,55,55.0,0,0,2,0,0
+ember-edison-number-theory,ExponentialSums,2,2,0,0,0,58,58.0,0,0,2,0,0
+ember-edison-number-theory,FiniteAbelianGlobalReciprocityv2,1,1,0,0,0,49,49,0,0,0,1,0
+ember-edison-number-theory,FrontierGRH,91,91,0,0,0,56.49,56,2,18,41,30,0
+ember-edison-number-theory,FrontierParity,2,2,0,0,0,61.5,61.5,0,1,1,0,0
+ember-edison-number-theory,LinearSieve,13,12,0,1,0,60.69,62,0,9,3,1,0
+ember-edison-number-theory,LinnikGoldbach,2,2,0,0,0,56,56.0,0,0,2,0,0
+ember-edison-number-theory,Marscarponetomako,3,3,0,0,0,56.33,55,0,0,3,0,0
+ember-edison-number-theory,MaynardSieve,13,11,0,2,0,58.85,57,2,3,5,3,0
+ember-edison-number-theory,MidpointWindow,3,3,0,0,0,58.33,61,0,2,0,1,0
+ember-edison-number-theory,ModularAndPartitions,1,1,0,0,0,54,54,0,0,1,0,0
+ember-edison-number-theory,OaiPowerFree,6,6,0,0,0,54,54.0,0,0,5,1,0
+ember-edison-number-theory,OpenAI,25,25,0,0,0,51.96,51,0,0,8,17,0
+ember-edison-number-theory,OpenAIJointDickman,13,13,0,0,0,58.23,58,0,1,12,0,0
+ember-edison-number-theory,OpenAIMath,166,166,0,0,0,54.05,54.0,1,3,91,71,0
+ember-edison-number-theory,OpenAIOstmann,7,7,0,0,0,53.43,53,0,0,4,3,0
+ember-edison-number-theory,ParityBarrier,9,9,0,0,0,58,58,0,3,6,0,0
+ember-edison-number-theory,PerronInversion,1,1,0,0,0,63,63,0,1,0,0,0
+ember-edison-number-theory,PrimalityCertificates,1,1,0,0,0,52,52,0,0,0,1,0
+ember-edison-number-theory,PrimeDistribution,2,2,0,0,0,54.5,54.5,0,0,1,1,0
+ember-edison-number-theory,PrimeGaps186,6,6,0,0,0,56.83,58.0,0,2,2,2,0
+ember-edison-number-theory,RayClassGroups,1,1,0,0,0,60,60,0,0,1,0,0
+ember-edison-number-theory,RiemannZeta,1,1,0,0,0,56,56,0,0,1,0,0
+ember-edison-number-theory,Saouter1998,1,1,0,0,0,56,56,0,0,1,0,0
+ember-edison-number-theory,SelbergSieveMoments,1,1,0,0,0,59,59,0,0,1,0,0
+ember-edison-number-theory,SieveMethods,1,1,0,0,0,55,55,0,0,1,0,0
+ember-edison-number-theory,TauCetiProject,13,13,0,0,0,52.54,52,0,0,5,8,0
+ember-edison-number-theory,TwinChen,1,1,0,0,0,63,63,0,1,0,0,0
+ember-edison-number-theory,Visio-Vanitas,20,19,0,1,0,60.6,60.0,2,7,9,2,0
+ember-edison-number-theory,WeakChen,175,172,0,3,0,54.39,53,3,21,99,49,3
+ember-edison-number-theory,Wu2008,3,3,0,0,0,61.67,62,1,1,1,0,0
+ember-edison-number-theory,ZeroDensity,1,1,0,0,0,60,60,0,0,1,0,0
+ember-edison-number-theory,markprizmic1-source,108,108,0,0,0,54.15,54.0,0,2,60,46,0
+ember-edison-number-theory,openai,67,67,0,0,0,52.46,52,0,1,31,35,0
+ember-edison-number-theory,openai-math,29,29,0,0,0,53.83,53,0,1,16,12,0
+ember-edison-number-theory,subfish-zhou,1,1,0,0,0,57,57,0,0,1,0,0
+ember-edison-number-theory,subfish-zhou/goldbach-lean,41,41,0,0,0,56.07,56,0,1,38,2,0
+erdos,(empty),162,76,65,6,15,44.02,48.0,0,0,14,77,71
+erdos,"Anon-Manuscript 14 — Non-CM Elliptic Artin Conjecture: Full Power-Saving Asymptotic for r >= 7, Optimal 6D Cohn-Elkies Criterion for r = 6, Explicit 13-/17-Point Theorems, and Full Quotient Distribution",5,5,0,0,0,66.8,67,4,1,0,0,0
+erdos,"Anon-Manuscript 15 — Uniform Torsion on Abelian Varieties in All Dimensions (General Merel Theorem, g >= 1) and Galois-Stable Cyclic Subgroups",6,6,0,0,0,65,65.0,0,6,0,0,0
+erdos,"Anon-Manuscript 16 — Beal Conjecture via Darmon Big Image, Witt-2 Carry Interpolation, and Explicit Diophantine Closures",15,13,0,2,0,59.93,61,2,6,5,2,0
+erdos,"Anon-Manuscript 19 — Full 1D Morton-Silverman Conjecture, Field-Uniform Dynamical Lang & Effective Quadratic Period Enumeration",6,6,0,0,0,66.17,66.0,2,4,0,0,0
+erdos,"Anon-Manuscript 20 — Linear Disjointness of the Mahler and Curve-Period Fields, 2-Adic Cyclotomic Monodromy & Full Chowla-Milnor Conjecture",7,6,0,0,1,66.71,67,5,2,0,0,0
+erdos,"Hypergraph Matching Tools — Matching Polynomials, Real-Rootedness, Fuss–Catalan Pressure, & Combinatorics",4,4,0,0,0,60,60.0,0,1,3,0,0
+erdos,all-scales-eps-elliott,18,18,0,0,0,51.06,49.5,0,0,5,13,0
+erdos,assembly,7,7,0,0,0,50,50,0,0,0,7,0
+erdos,correlation,2,1,1,0,0,45,45.0,0,0,0,1,1
+erdos,erdos-1191-sidon-prefixes,23,22,1,0,0,56.83,58,0,1,18,4,0
+erdos,erdos-66-logarithmic-bases,24,24,0,0,0,59.88,60.0,0,9,15,0,0
+erdos,foundation,685,362,271,3,49,43.92,48,0,1,59,351,274
+erdos,square-root-smooth-triples-exact-density,71,49,22,0,0,51.54,53,0,5,34,19,13
+erdos,tuza-triangle-packing,31,30,1,0,0,53.03,52,0,1,12,18,0
+five-flow,combinatorics,96,91,5,0,0,49.25,50.0,0,0,0,91,5
+goldbach,(empty),428,348,54,16,10,51.55,51.5,3,56,140,169,60
+goldbach,AlpogeReadable,52,49,3,0,0,50.33,51.0,0,0,0,49,3
+goldbach,Anon-Manuscript 01 — Optimal GL(2) Automorphic–Multiplicative Two-Point Elliott Bounds & Joint Sato–Tate × Erdős–Kac Local Laws,8,8,0,0,0,63.75,64.0,0,8,0,0,0
+goldbach,Anon-Manuscript 02 — Quasipolynomial Higher-Order Gowers Uniformity & Explicit Pretentious Model Subtraction,8,8,0,0,0,64,63.5,1,7,0,0,0
+goldbach,Anon-Manuscript 03 — Polylogarithmic Short-Interval Binary Elliott Correlations & Moving-Shift Chowla Asymptotics,8,8,0,0,0,66.25,66.0,2,6,0,0,0
+goldbach,Anon-Manuscript 04 — Number-Field Two-Point Kubilius Coupling & 2D Gaussian Short-Box MRT Bounds,8,8,0,0,0,63,63.5,0,8,0,0,0
+goldbach,Anon-Manuscript 05 — Two-Point Elliott Bounds & 2D Joint Erdős–Kac Local Limit Theorems over the Gaussian Integers Z[i],8,7,0,0,1,63.75,64.0,0,7,1,0,0
+goldbach,Anon-Manuscript 06 — Fixed-Shift Replacement & Two-Newform Asymptotics for Non-CM Rankin–Selberg Square Weights,8,8,0,0,0,63.62,64.0,0,8,0,0,0
+goldbach,Anon-Manuscript 07 — Multi-Point Multiplicative Correlations & Joint Erdős–Kac Local Limit Theorems Along Nonlinear Polynomial Shifts,8,8,0,0,0,65.38,66.0,1,7,0,0,0
+goldbach,"Anon-Manuscript 12 — Bombieri–Vinogradov Theorems for Fouvry–Iwaniec Primes and Diagonal Binary Quadratic Forms, Factored-Moduli Distribution up to 3/22, and Single-Base Artin Primitive Roots",2,2,0,0,0,67.5,67.5,2,0,0,0,0
+goldbach,"Anon-Manuscript 18 — Thin-Prime Binary Goldbach, Fixed-q and Integer Exceptional Sets, and Ultra-Sparse Additive Targets",12,12,0,0,0,66.58,68.0,9,2,1,0,0
+goldbach,AnonManuscript,85,79,1,5,0,51.47,52,0,0,33,46,6
+goldbach,Beal,48,48,0,0,0,50.79,51.0,0,0,1,47,0
+goldbach,FermatCatalan,58,49,9,0,0,47.16,48.0,0,0,0,49,9
+goldbach,Goldbach Analytic Infrastructure — Brun–Titchmarsh & Dispersion Upper Bounds,5,5,0,0,0,59.6,60,0,0,5,0,0
+goldbach,Goldbach Analytic Infrastructure — Global Binary Goldbach Exceptional Set,5,5,0,0,0,53,53,0,0,5,0,0
+goldbach,Goldbach Analytic Infrastructure — Goldbach–Linnik Powers-of-Two Circle Method,5,5,0,0,0,58.2,59,0,0,5,0,0
+goldbach,Goldbach Analytic Infrastructure — Hyper-Kloosterman & Ternary Divisor Dispersion,5,5,0,0,0,59.4,59,0,1,4,0,0
+goldbach,Goldbach Analytic Infrastructure — Large Values & Zero-Density Engine,5,5,0,0,0,59.8,60,0,0,5,0,0
+goldbach,Goldbach Analytic Infrastructure — Prime AP Variance & Goldbach Sieve Upper Bounds,5,5,0,0,0,59.8,60,0,0,5,0,0
+goldbach,Goldbach Analytic Infrastructure — Short-Interval Binary Goldbach Exceptional Set,5,4,0,0,1,60.4,61,0,3,2,0,0
+goldbach,Goldbach Analytic Infrastructure — Spectral Shifted Convolution & Additive Divisors,5,3,2,0,0,53.8,59,0,1,2,2,0
+goldbach,Goldbach Analytic Infrastructure — Weighted Sieve & Almost-Prime P_2 Engine,5,5,0,0,0,57.8,59,0,1,4,0,0
+goldbach,"Goldbach Cross-Literature Synthesis — Additive Energy, Sum–Product & Goldbach Coverage",5,5,0,0,0,57.2,57,0,0,5,0,0
+goldbach,Goldbach Cross-Literature Synthesis — BDG Vinogradov k(k+1) vs Hua 2^k Crossover & Circle-Method Positivity,5,5,0,0,0,57.6,58,0,0,5,0,0
+goldbach,Goldbach Cross-Literature Synthesis — BFI & Fouvry–Radziwiłł Beyond-1/2 Level of Distribution,5,5,0,0,0,58.6,58,0,0,5,0,0
+goldbach,"Goldbach Cross-Literature Synthesis — BKT Finite-Field Sum-Product, Szemerédi–Trotter, Hurwitz & Minkowski",5,5,0,0,0,58,58,0,0,5,0,0
+goldbach,"Goldbach Cross-Literature Synthesis — Balasubramanian T^(1/3) Second Moment, Littlewood S₁ & Hoheisel Short Gaps",5,5,0,0,0,61,62,0,3,2,0,0
+goldbach,Goldbach Cross-Literature Synthesis — Barban–Davenport–Halberstam Variance & Shifted-Prime Dispersion,5,5,0,0,0,60.4,60,0,2,3,0,0
+goldbach,Goldbach Cross-Literature Synthesis — Binary Exceptional-Set Progression & Siegel-Zero Dichotomy,5,5,0,0,0,59,59,0,0,5,0,0
+goldbach,"Goldbach Cross-Literature Synthesis — Bogolyubov Bohr Sets, Erdős–Heilbronn Restricted Sumsets & Nullstellensatz",5,5,0,0,0,58,59,0,0,5,0,0
+goldbach,"Goldbach Cross-Literature Synthesis — Brun–Titchmarsh 2/(1-α) Ratio, Elliott–Halberstam & Rich Residue Density",5,5,0,0,0,59.8,60,0,1,4,0,0
+goldbach,Goldbach Cross-Literature Synthesis — Brun–Titchmarsh Multi-Regime & Chen Penalty Reduction,5,5,0,0,0,59.2,59,0,1,4,0,0
+goldbach,"Goldbach Cross-Literature Synthesis — Burgess Character Sums, Pólya–Vinogradov & Effective Siegel–Tatuzawa",5,5,0,0,0,60.2,60,0,2,3,0,0
+goldbach,"Goldbach Cross-Literature Synthesis — Burgess r-Step Subconvexity, Vinogradov 1/(4√e) Saving & Linnik–Xylouris Gap",5,5,0,0,0,59,59,0,0,5,0,0
+goldbach,"Goldbach Cross-Literature Synthesis — Chen Weighted Sieve, Pascadi 5/8 Boost & Buchstab Duality",5,5,0,0,0,59.2,59,0,0,5,0,0
+goldbach,"Goldbach Cross-Literature Synthesis — Critical-Line Zeros, Korobov–Vinogradov & Major-Arc Stability",5,5,0,0,0,59.4,59,0,1,4,0,0
+goldbach,Goldbach Cross-Literature Synthesis — DFI–Fouvry–Michel–FKM Trace-Function Bilinear Cancellation,5,5,0,0,0,59.4,59,0,0,5,0,0
+goldbach,"Goldbach Cross-Literature Synthesis — Deligne Ramanujan–Petersson, Ingham 4th Moment & Dusart Explicit Primes",5,5,0,0,0,58,59,0,1,3,1,0
+goldbach,"Goldbach Cross-Literature Synthesis — Duffin–Schaeffer Measure Compression, Baker Log-Forms & Minor-Arc Survival",5,5,0,0,0,60.8,60,0,2,3,0,0
+goldbach,"Goldbach Cross-Literature Synthesis — Erdős–Ginzburg–Ziv Zero-Sum, Olson Davenport Constant & Turán Graphs",5,5,0,0,0,57,58,0,0,4,1,0
+goldbach,"Goldbach Cross-Literature Synthesis — Erdős–Kac Normal Law, Squarefree Möbius Parity & Sierpiński Annulus",5,5,0,0,0,59.2,59,0,0,5,0,0
+goldbach,Goldbach Cross-Literature Synthesis — Gallagher Hybrid Large Sieve & Montgomery–Vaughan Orthogonality,5,5,0,0,0,57.8,57,0,0,5,0,0
+goldbach,"Goldbach Cross-Literature Synthesis — Halász Pretentious Decay, Daboussi Cancellation & Large-Values Duality",5,5,0,0,0,59,59,0,1,4,0,0
+goldbach,"Goldbach Cross-Literature Synthesis — Hardy–Littlewood Singular Series, Chen 1+2 Margin & Parity-Breaking Split",5,5,0,0,0,59.8,60,0,1,4,0,0
+goldbach,Goldbach Cross-Literature Synthesis — Harman Comparison Sieve & Maynard–Iwaniec Brun–Titchmarsh Hybrid,5,5,0,0,0,60.2,61,0,3,2,0,0
+goldbach,Goldbach Cross-Literature Synthesis — Kelley–Meka vs Behrend 3-AP Density Window & Gowers U2 Fourier Bias,5,5,0,0,0,59.2,59,0,0,5,0,0
+goldbach,"Goldbach Cross-Literature Synthesis — Kloosterman Bilinear Cancellation, Kim–Sarnak 7/64 Spectral Gain & Residue Dispersion",5,5,0,0,0,60.2,60,0,1,4,0,0
+goldbach,"Goldbach Cross-Literature Synthesis — Kloosterman Reciprocity, BFI Dispersion & Additive Divisors",5,5,0,0,0,60,60,0,2,3,0,0
+goldbach,Goldbach Cross-Literature Synthesis — Kneser–Freiman Additive Structure & Erdős–Rényi/Fuchs Representation Bounds,5,5,0,0,0,59.6,60,0,1,4,0,0
+goldbach,"Goldbach Cross-Literature Synthesis — Kusmin–Landau Exponential Sums, Erdős–Turán Discrepancy & Koksma Quadrature",5,5,0,0,0,58.6,59,0,1,4,0,0
+goldbach,"Goldbach Cross-Literature Synthesis — Kuznetsov Spectral Bounds, Watt Large Sieve & Heath-Brown Fourth Moment",5,5,0,0,0,59.2,59,0,0,5,0,0
+goldbach,"Goldbach Cross-Literature Synthesis — Landau Siegel-Zero Repulsion, Gauss-Sum Damping & Bombieri Large Sieve",5,5,0,0,0,60,60,0,2,3,0,0
+goldbach,"Goldbach Cross-Literature Synthesis — Large-Values Architecture, Huxley 12/5 & Guth–Maynard 30/13",5,5,0,0,0,59.4,60,0,0,5,0,0
+goldbach,Goldbach Cross-Literature Synthesis — Linnik Powers-of-2 & Short-Interval Exceptional-Set Hybrids,5,5,0,0,0,59.6,60,0,1,4,0,0
+goldbach,Goldbach Cross-Literature Synthesis — Maynard Brun–Titchmarsh Constant-2 & Chen Switching Surplus,5,5,0,0,0,59.2,59,0,1,4,0,0
+goldbach,"Goldbach Cross-Literature Synthesis — Mertens Products, Chebyshev–Shapiro & Singular-Series Floors",5,5,0,0,0,58.6,58,0,0,5,0,0
+goldbach,"Goldbach Cross-Literature Synthesis — Montgomery GUE Pair Correlation, Maynard–Tao Multiplicity & Prime-Gap Duality",5,5,0,0,0,59.2,59,0,0,5,0,0
+goldbach,"Goldbach Cross-Literature Synthesis — Paley Character Oscillation, Brauer–Siegel Class Number & Landau–Schmidt ψ(x)",5,5,0,0,0,59.2,60,0,1,4,0,0
+goldbach,Goldbach Cross-Literature Synthesis — Pascadi–Lichtman–Blomer Spectral Density & Triply-Well-Factorable 5/8,5,5,0,0,0,60.6,60,0,2,3,0,0
+goldbach,"Goldbach Cross-Literature Synthesis — Plünnecke–Ruzsa Doubling, Erdős–Tetali Bases & Prime-Gap Energy Coverage",5,5,0,0,0,60,60,0,1,4,0,0
+goldbach,Goldbach Cross-Literature Synthesis — Quasi-RH Half-Planes & Zero-Density Short-Interval Variance,5,5,0,0,0,60.4,61,0,4,1,0,0
+goldbach,"Goldbach Cross-Literature Synthesis — Ramanujan Sums, Divisor-Square Summatory & Nagura Prime Shells",5,5,0,0,0,60.4,60,0,2,3,0,0
+goldbach,Goldbach Cross-Literature Synthesis — Richert–Kuhn–Greaves Weighted Sieves & Shifted-Prime P_r,5,5,0,0,0,58.8,59,0,0,5,0,0
+goldbach,"Goldbach Cross-Literature Synthesis — Roth 2D Irregularities, Schmidt 1D Discrepancy & Weyl Equidistribution",5,5,0,0,0,58.6,59,0,0,5,0,0
+goldbach,"Goldbach Cross-Literature Synthesis — Sato–Tate Catalan Moments, Chebyshev SU(2) Orthogonality & Lang–Trotter Density",5,5,0,0,0,59.4,59,0,1,4,0,0
+goldbach,"Goldbach Cross-Literature Synthesis — Selberg Λ²-Sieve, Sathe–Selberg & Parity Margins",5,5,0,0,0,59.2,60,0,1,4,0,0
+goldbach,Goldbach Cross-Literature Synthesis — Short-Interval Exceptional Sets & Character Zero Density,5,4,0,0,1,59.8,60,0,2,3,0,0
+goldbach,Goldbach Cross-Literature Synthesis — Short-Interval Zero-Density & Pigeonhole Coupling,5,5,0,0,0,59.4,60,0,2,3,0,0
+goldbach,"Goldbach Cross-Literature Synthesis — Singular Series Euler Floor, Totient Ceiling & MV Major-Arc Stability",5,5,0,0,0,58.4,58,0,0,5,0,0
+goldbach,"Goldbach Cross-Literature Synthesis — Smooth Numbers, Dickman–Rankin & 5/8 AP Level",5,5,0,0,0,58.4,58,0,1,4,0,0
+goldbach,"Goldbach Cross-Literature Synthesis — Solymosi 4/3 Sum-Product, BSG Energy Transfer & Freiman 3k-4 Doubling",5,5,0,0,0,59,59,0,1,4,0,0
+goldbach,"Goldbach Cross-Literature Synthesis — Subconvexity, van der Corput & Exponential-Sum Hierarchy",5,5,0,0,0,57.6,58,0,0,5,0,0
+goldbach,Goldbach Cross-Literature Synthesis — Ternary Divisor τ₃ in AP & Trilinear Type-I₃ Dispersion,5,5,0,0,0,59.8,60,0,1,4,0,0
+goldbach,"Goldbach Cross-Literature Synthesis — Turán Power Sums, Backlund–Selberg S(T) & Hardy–Littlewood Second Moment",5,5,0,0,0,61,61,0,3,2,0,0
+goldbach,"Goldbach Cross-Literature Synthesis — Turán–Kubilius Concentration, Normal Order & Divisor Extremals",5,5,0,0,0,61,61,0,3,2,0,0
+goldbach,"Goldbach Cross-Literature Synthesis — Vaughan Decomposition, Type-II Bilinear Sums & Minor-Arc Optimization",5,5,0,0,0,60,61,0,3,2,0,0
+goldbach,"Goldbach Cross-Literature Synthesis — Vinogradov MVT (BDG–Wooley), Weyl & Minor-Arc Moments",5,5,0,0,0,60.8,61,0,3,2,0,0
+goldbach,"Goldbach Cross-Literature Synthesis — Voronoi 1/3 Divisor Summation, Hyperbola & Dispersion Budgets",5,5,0,0,0,61.6,61,0,4,1,0,0
+goldbach,"Goldbach Cross-Literature Synthesis — Zero-Density, Prime Gaps & Short-Interval Goldbach Coupling",5,5,0,0,0,58.2,58,0,0,5,0,0
+goldbach,Goldbach Exploratory Circle Method — Fourth-Moment Minor Arcs & Quasi-RH Synthesis,5,5,0,0,0,60.2,60,0,1,4,0,0
+goldbach,Goldbach Exploratory Dyadic 2^k Carry Laws & Re(s)=1/4 Mellin Zero-Pair Reduction,5,5,0,0,0,60.2,60,0,2,3,0,0
+goldbach,Goldbach Exploratory Dyadic 2^k Cyclotomic Tower & Wave 34 Power-Saving Pipeline,5,5,0,0,0,58.6,58,0,0,5,0,0
+goldbach,Goldbach Exploratory Parity-Breaking & Triply-Well-Factorable Sieve Synthesis,10,10,0,0,0,59.4,59.0,0,2,8,0,0
+goldbach,"Goldbach Exploratory Parity-Breaking — Liouville Cancellation, Semiprime Strips & Sieve Ceilings",5,5,0,0,0,58.8,59,0,0,5,0,0
+goldbach,"Goldbach Original Breakthroughs — Odd Dirichlet Character Projection, Modular-Inverse Switching & Erdős–Turán Causality",7,7,0,0,0,64.43,64,1,6,0,0,0
+goldbach,GoldbachDeep,10,10,0,0,0,58.9,59.0,0,4,6,0,0
+goldbach,GoldbachSteps,200,182,14,0,4,52.85,53.0,0,1,113,83,3
+goldbach,GoldbachToolLab,1009,2,822,1,184,45.07,43,0,10,176,555,268
+goldbach,LandauRatiosGWX,1,0,1,0,0,36,36,0,0,0,0,1
+goldbach,Li–Liu WEH(0.999),1,1,0,0,0,59,59,0,0,1,0,0
+goldbach,OGPMain,108,89,19,0,0,50.78,53.0,0,0,67,22,19
+goldbach,PrimeSampling,18,15,2,0,1,49.78,51.0,0,0,0,16,2
+goldbach,Pure-Kernel Analytic & Algebraic Verification Infrastructure (Lean 4.36),2,2,0,0,0,71,71.0,2,0,0,0,0
+goldbach,SpectralChen,24,21,3,0,0,49.58,51.0,0,0,0,22,2
+goldbach,additive-combinatorics,224,220,0,0,4,47.87,48.0,0,0,0,224,0
+goldbach,additive-goldbach-structures,22,22,0,0,0,55.23,55.5,0,1,14,7,0
+goldbach,correlation,5774,4414,741,487,132,50.64,51.0,14,312,1312,3501,635
+goldbach,counting,13,13,0,0,0,58.69,59,0,3,10,0,0
+goldbach,exceptions,1184,782,75,294,33,49.68,51.0,5,86,155,752,186
+goldbach,foundation,807,781,6,9,11,51.29,51,0,26,171,598,12
+goldbach,frontier,56,19,3,34,0,43.2,37.0,0,5,12,4,35
+goldbach,grh,237,211,22,0,4,51.47,52,0,12,71,135,19
+goldbach,quality-archive,60,60,0,0,0,50.3,51.0,0,0,6,54,0
+goldbach,ratios-conditional,30,26,2,0,2,57.63,59.5,0,5,23,0,2
+goldbach,rough-fifth-parity,9,9,0,0,0,61.11,62,0,6,3,0,0
+goldbach,signed-factor-windows,103,96,7,0,0,58.15,59,0,26,65,12,0
+goldbach,z-parity-spectral-hyperbola,8,8,0,0,0,63.88,64.5,0,8,0,0,0
+goldbach-other,go-cert,3,3,0,0,0,53.67,53,0,0,3,0,0
+goldbach-other,go-first,3,3,0,0,0,54.67,55,0,0,3,0,0
+goldbach-other,go-local,4,4,0,0,0,54.25,53.0,0,0,2,2,0
+goldbach-other,go-moments,5,5,0,0,0,57.2,57,0,0,5,0,0
+goldbach-other,go-open,2,0,2,0,0,39,39.0,0,0,0,0,2
+hash-collision-lab,correlation,11,11,0,0,0,49,48,0,0,0,11,0
+hash-collision-lab,foundation,187,187,0,0,0,47.1,47,0,0,0,187,0
+joshi-abc,(empty),2,2,0,0,0,47,47.0,0,0,0,2,0
+joshi-abc,OpenAI,1,1,0,0,0,59,59,0,0,1,0,0
+joshi-abc,OpenAIClassicalABC,8,8,0,0,0,52,51.0,0,0,3,5,0
+joshi-abc,correlation,180,106,0,74,0,47.5,48.0,0,0,17,131,32
+joshi-abc,foundation,162,60,0,102,0,39.29,34.0,0,0,0,62,100
+kourovka,FormalConjectures,19,0,17,0,2,37.58,36,0,0,0,2,17
+legendre,(empty),3,1,2,0,0,39.67,37,0,0,0,1,2
+legendre,LandauRatiosGWX,1,0,1,0,0,36,36,0,0,0,0,1
+legendre,correlation,42,19,23,0,0,42.83,38.0,0,1,6,12,23
+legendre,foundation,3,2,1,0,0,43.67,48,0,0,0,2,1
+legendre,frontier,4,0,0,4,0,34,34.0,0,0,0,0,4
+list-edge-colouring,combinatorics,98,90,8,0,0,49.21,50.0,0,0,10,80,8
+log-rank,correlation,118,103,7,4,4,49.23,50.0,0,0,2,109,7
+log-rank,foundation,189,189,0,0,0,47.06,47,0,0,0,189,0
+lonely-runner,lr-boundary,11,11,0,0,0,51.73,52,0,0,2,9,0
+lonely-runner,lr-general-n-integer-lattice-and-sieve,5,4,1,0,0,48.4,51,0,0,0,4,1
+lonely-runner,lr-mod443-quartic-and-bochner,9,7,2,0,0,52.11,54,0,1,5,1,2
+lonely-runner,lr-open,8,5,3,0,0,53.12,57.5,0,4,1,1,2
+lonely-runner,lr-prime-block-dissection,9,7,2,0,0,48.89,52,0,0,1,6,2
+lonely-runner,lr-rank,5,5,0,0,0,55,54,0,0,4,1,0
+lonely-runner,lr-residues,14,14,0,0,0,57.64,59.0,0,1,13,0,0
+lonely-runner,lr-time,5,5,0,0,0,57.8,59,0,0,5,0,0
+lonely-runner,lr-twenty,43,43,0,0,0,56.44,57,0,3,35,5,0
+math-encyclopedia,FormalConjectures,331,53,264,0,14,38.12,35,0,0,2,65,264
+mathoverflow,FormalConjectures,12,1,9,0,2,40.25,38.0,0,0,0,3,9
+millennium,FormalConjectures,8,0,8,0,0,37.12,37.0,0,0,0,0,8
+millennium,OpenAIProofPorts,41,41,0,0,0,49.32,49,0,0,1,40,0
+mols-ten,combinatorics,124,107,17,0,0,48.77,50.0,0,0,7,100,17
+no-three-in-line,correlation,108,60,0,45,3,47.02,48.0,0,0,6,85,17
+no-three-in-line,foundation,183,183,0,0,0,47.96,48,0,0,0,183,0
+odd-perfect,(empty),21,15,6,0,0,51.24,56,0,2,11,3,5
+odd-perfect,correlation,47,30,16,0,1,45.47,47,0,2,5,24,16
+oeis,(empty),47,6,41,0,0,41.94,40,0,0,5,10,32
+oeis,FormalConjectures,355,31,310,0,14,38.1,36,0,0,3,42,310
+oeis,analytic-nt,5,3,2,0,0,46.2,51,0,0,1,2,2
+oeis,diophantine,4,3,1,0,0,47.25,50.5,0,0,0,3,1
+optimization-constants,FormalConjectures,5,3,2,0,0,46.4,50,0,0,1,2,2
+paper-problems,FormalConjectures,76,12,62,0,2,39.13,36.0,0,0,3,11,62
+perfect-factors-sixty-four,capped-shores,4,4,0,0,0,52.5,52.0,0,0,2,2,0
+perfect-factors-sixty-four,full-problem,1,1,0,0,0,52,52,0,0,0,1,0
+perfect-factors-sixty-four,marked-lifts,7,7,0,0,0,53,53,0,0,4,3,0
+perfect-factors-sixty-four,orbit-seeds,8,7,1,0,0,52,53.5,0,0,5,2,1
+perfect-factors-sixty-four,prime-cut-rigidity,1,1,0,0,0,56,56,0,0,1,0,0
+perfect-factors-sixty-four,prime-splits,14,11,3,0,0,51.64,53.5,0,0,8,3,3
+planar-jacobian,foundation,86,84,2,0,0,51.21,49.5,0,0,38,47,1
+prime-certificates,faster-algorithms,7,7,0,0,0,51,50,0,0,1,6,0
+prime-certificates,foundation,8,7,1,0,0,54.12,55.5,0,1,5,1,1
+prime-certificates,lower-bounds,12,12,0,0,0,51.58,51.0,0,0,3,9,0
+prime-certificates,upper-bounds,33,31,2,0,0,52.67,54,0,0,20,11,2
+quadratic-primes,(empty),8,5,3,0,0,44,47.0,0,0,0,5,3
+quadratic-primes,LandauRatiosGWX,1,0,1,0,0,37,37,0,0,0,0,1
+quadratic-primes,correlation,166,126,20,17,3,46.99,48.0,0,2,9,126,29
+quadratic-primes,foundation,272,266,1,2,3,47.46,47.0,0,0,0,270,2
+quadratic-primes,frontier,5,0,0,5,0,34,34,0,0,0,0,5
+quantum-problems,FormalConjectures,14,1,13,0,0,37.29,36.0,0,0,0,1,13
+steiner-four-five-twenty-one,combinatorics,9,7,2,0,0,47.56,49,0,0,0,8,1
+tfc,foundation,214,208,0,6,0,49.61,49.0,0,0,28,180,6
+triangle-log-saving,(empty),799,610,135,0,54,57.89,60,6,329,312,147,5
+turan-hypergraphs,combinatorics,103,96,0,5,2,49.82,50,0,0,5,93,5
+twin-primes,(empty),88,83,1,0,4,58.23,59.0,1,24,50,12,1
+twin-primes,LandauRatiosGWX,1,0,1,0,0,36,36,0,0,0,0,1
+twin-primes,Pointwise Exponential Two-Point Mobius/Liouville Chowla and Macroscopic Bilinear Divisor Bounds (18(d + e) < n) over Fixed Characteristic-3 F_3[T],8,8,0,0,0,65.38,65.0,2,6,0,0,0
+twin-primes,PrimeGaps168,54,52,2,0,0,52.74,53.5,0,0,39,13,2
+twin-primes,PrimeGaps186,3,3,0,0,0,58,57,0,0,3,0,0
+twin-primes,Small-q Function-Field Twin Primes & Goldbach — Fixed q = 3 Equal-Degree Asymptotics,5,5,0,0,0,66.2,66,2,3,0,0,0
+twin-primes,Small-q Function-Field Twin Primes & Goldbach — Fixed q = 3 Masked Hankel Fourth-Moment Push Beyond Half-Depth,6,6,0,0,0,67.83,67.5,6,0,0,0,0
+twin-primes,char3-goldbach-1d-chowla-cartier,14,11,2,0,1,59.79,62.0,0,12,0,2,0
+twin-primes,correlation,355,248,72,30,5,49.07,48,0,12,75,227,41
+twin-primes,foundation,122,77,8,26,11,48.71,49.0,0,1,20,84,17
+twin-primes,frontier,9,0,0,9,0,34,34,0,0,0,0,9
+twin-primes,odd-char-shifted-prime-operator,12,4,3,0,5,57.25,60.5,0,6,3,3,0
+vizing,vizing-domination-four-vertical-dissection,9,7,2,0,0,49.11,52,0,0,1,6,2
+vizing,vizing-domination-four-wave2-refinement,11,9,2,0,0,49,51,0,0,1,8,2
+vizing,vz-bounds,17,17,0,0,0,57.12,58,0,0,15,2,0
+vizing,vz-cover,8,8,0,0,0,52.5,51.5,0,0,3,5,0
+vizing,vz-families,11,11,0,0,0,54.45,54,0,0,11,0,0
+vizing,vz-finite,11,11,0,0,0,51.91,52,0,0,2,9,0
+vizing,vz-labels,12,11,1,0,0,51.92,52.0,0,0,4,7,1
+vizing,vz-open,4,2,2,0,0,47.75,47.5,0,0,2,0,2
+written-on-the-wall,FormalConjectures,26,14,5,0,7,47.04,49.0,0,0,1,20,5
